@@ -1,5 +1,23 @@
 # Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models
 
+
+<p align="center">
+  <a href="https://github.com/leeyejin1231/DLM_Steering/stargazers">
+    <img src="https://img.shields.io/github/stars/leeyejin1231/DLM_Steering?style=social" alt="GitHub Repo stars">
+  </a>
+  <a href="https://github.com/leeyejin1231/DLM_Steering/commits/main">
+    <img src="https://img.shields.io/github/last-commit/leeyejin1231/DLM_Steering" alt="GitHub last commit">
+  </a>
+  <a href="https://github.com/leeyejin1231/DLM_Steering/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/leeyejin1231/DLM_Steering?color=orange" alt="GitHub contributors">
+  </a>
+</p>
+
+<div align="center">
+    <a href="https://arxiv.org/abs/2605.13043"><b>📖 </b>Paper Link</a> (ICLR 2027)
+</div><br>
+
+
 > **Adaptive Steering and Remasking** is an inference-time defense for diffusion language models (DLMs). It adapts the strength of safety steering to the current denoising state and, when a lightweight detector flags the first generated block as unsafe, remasks that block together with part of the prompt and regenerates it under steering.
 
 ## 🛡️ Overview
